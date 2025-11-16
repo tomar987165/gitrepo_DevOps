@@ -1,0 +1,5 @@
+2025-11-16 07:25:07,203 - DEBUG - Checking bean grinder RPMs
+2025-11-16 07:25:07,205 - INFO - Oreder #123 Completed
+2025-11-16 07:25:07,205 - WARNING - Low milk suplly
+2025-11-16 07:25:07,206 - ERROR - Coffee machine malfucntion
+2025-11-16 07:25:07,206 - CRITICAL - Power outage ! closing shop

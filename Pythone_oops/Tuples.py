@@ -1,0 +1,5 @@
+my_tuple=(1,2,3,4,5,6,7)
+print(my_tuple)
+print("Data type: ", type(my_tuple))
+print("Element at index 2: ", my_tuple[2])
+print("Element at index -2: ", my_tuple[-2])
